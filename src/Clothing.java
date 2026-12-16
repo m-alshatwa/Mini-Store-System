@@ -15,4 +15,19 @@ public class Clothing extends Product{
     boolean isSizeAvailable(String size){
         return this.size.equals(size);
     }
+
+    @Override
+    public String getCategory(){
+        return "Clothing";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + " | Size: " + size + " | Fabric type: "+ fabricType;
+    }
+
+    @Override
+    public double calculateDeliveryFee(){
+        return 5;
+    }
 }

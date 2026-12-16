@@ -15,4 +15,19 @@ public class Smartphone extends Electronics{
     public int getStorageCapacity() {
         return storageCapacity;
     }
+
+    @Override
+    public String getCategory(){
+        return "Smartphone";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + " | OS: " + operatingSystem + " | Storage Capacity: " + storageCapacity;
+    }
+
+    @Override
+    public double calculateDeliveryFee(){
+        return super.calculateDeliveryFee() + 15;
+    }
 }

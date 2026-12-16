@@ -21,8 +21,16 @@ public class StoreTest {
                 new Customer("Omar", 300)
         };
 
+        User users[] = {
+                new Customer("Khalid", 1500),
+                new Customer("Sara", 2000),
+                new Employee("Ali", 1550),
+                new BusinessCustomerRepresentative("Saad", "CEO", "123", 134324)
+        };
+
         cts[0].addToCart(ele);
-        cts[0].addToCart(clo);
+        cts[0].addToCart(clo, 2);
+
 
         cts[1].addToCart(sm);
         cts[1].addToCart(dp);

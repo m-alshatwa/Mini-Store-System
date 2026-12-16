@@ -25,7 +25,17 @@ public class Inventory {
 
     public void printCatalog(){
         for (int i=0; i <productCount; i++){
-            System.out.println("#" + products[i].getProductId() + " " + products[i].getName() + " | " + products[i].getPrice() + " SAR | Stock: " + products[i].getStockQuantity());
+            System.out.println(products[i]);
         }
+    }
+
+    public boolean contains(Product pro){
+        for (int i=0; i <productCount; i++){
+            if (products[i].equals(pro)){
+                System.out.println( pro.getName()+ " is already in the catalog.");
+                return false;
+            }
+        }
+        return true;
     }
 }

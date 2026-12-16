@@ -17,4 +17,22 @@ public class DairyProduct extends Grocery{
             System.out.println("need refrigeration");
         }
     }
+
+    @Override
+    public String getCategory(){
+        return "Dairy";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + " | Exp: " + expirationDate + " | Requires Refrigeration: " + requiresRefrigeration;
+    }
+
+    @Override
+    public double calculateDeliveryFee(){
+        if(requiresRefrigeration){
+            return super.calculateDeliveryFee() + 8;
+        }
+        return super.calculateDeliveryFee();
+    }
 }

@@ -10,5 +10,14 @@ public class Employee extends User{
         return salary * (percentage / 100);
     }
 
+    @Override
+    public String getRole(){
+        return "Employee";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + "Salary: " + salary;
+    }
 
 }

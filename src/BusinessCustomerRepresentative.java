@@ -18,5 +18,15 @@ public class BusinessCustomerRepresentative extends User{
         creditLimit += amount;
     }
 
+    @Override
+    public String getRole(){
+        return "Corporate Rep";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + "Company name: " + companyName + " Credit: " + creditLimit;
+    }
+
 
 }

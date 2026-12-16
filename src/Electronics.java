@@ -22,5 +22,20 @@ public class Electronics extends Product{
         setPrice(getPrice() - getPrice() * (percentage/100));
     }
 
+    @Override
+    public String getCategory(){
+        return "Electronics";
+    }
+
+    @Override
+    public String toString(){
+        return super.toString() + " | Warranty Months: " + warrantyMonths;
+    }
+
+    @Override
+    public double calculateDeliveryFee(){
+        return 25;
+    }
+
 
 }

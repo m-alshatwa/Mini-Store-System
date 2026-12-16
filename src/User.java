@@ -19,4 +19,13 @@ public class User {
     public String getName() {
         return name;
     }
+
+    public String getRole(){
+        return "User";
+    }
+
+    @Override
+    public String toString(){
+        return getRole() + ": " + name + " (ID: " + id + ")";
+    }
 }
